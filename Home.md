@@ -1,2 +1,2 @@
-Welcome to the Crashweb wiki!
+Welcome to the Crashweb wiki!<br/>
 **wiki test**
